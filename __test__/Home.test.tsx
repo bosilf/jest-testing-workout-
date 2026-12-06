@@ -40,7 +40,7 @@ describe("the homepage works ok", () => {
 
     fireEvent.click(startWorkoutButton[0])
 
-    let goBackButton = screen.getByText(/go back/i)
+    const goBackButton = screen.getByText(/go back/i)
     expect(goBackButton).toBeInTheDocument()
 
     fireEvent.click(goBackButton)
