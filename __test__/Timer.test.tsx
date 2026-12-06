@@ -1,5 +1,5 @@
 import { fireEvent, render, screen } from '@testing-library/react'
-import Timer from '.'
+import Timer from '../components/Timer'
 import { act } from 'react'
 
 describe("The timer works", () => {
@@ -91,7 +91,7 @@ describe("The timer works", () => {
     jest.useFakeTimers()
     render(<Timer startTime={1} />)
 
-    let startButton = screen.getByRole("button", { "name": /start/i })
+    const startButton = screen.getByRole("button", { "name": /start/i })
 
     fireEvent.click(startButton)
 
