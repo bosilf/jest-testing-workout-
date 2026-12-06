@@ -1,7 +1,5 @@
 # Proposal:
 
-
-
 ## Workout timer
 
 On homepage, choose between workouts. 
@@ -24,3 +22,7 @@ Click the "go back" button to go back to the homepage, with all the workout sele
 ![started counting](public/images/timer.png)
 ---
 ![timer ends](public/images/victory.png)
+
+## Feedback:
+
+The tests are easy to understand and the jest.useFakeTimers() and jest.useRealTimers() is appreciated. I'd add the correct dir path for the imports of the test to make it clearer for the tester.
