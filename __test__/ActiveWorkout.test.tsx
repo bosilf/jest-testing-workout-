@@ -1,5 +1,5 @@
 import { fireEvent, render, screen } from '@testing-library/react'
-import ActiveWorkout from '.'
+import ActiveWorkout from '../components/ActiveWorkout'
 
 describe("The ActiveWorkout works ok", () => {
 
@@ -17,7 +17,7 @@ describe("The ActiveWorkout works ok", () => {
   test("calls goback funcion when goback button is clicked", () => {
     render(<ActiveWorkout workout={mockWorkout} goBack={mockFunction} />)
 
-    let goBack = screen.getByRole("button", { "name": /go back/i })
+    const goBack = screen.getByRole("button", { "name": /go back/i })
     expect(goBack).toBeInTheDocument()
 
     fireEvent.click(goBack)
